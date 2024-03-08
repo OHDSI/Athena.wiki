@@ -109,4 +109,4 @@ Download history contains all bundles available for the user. It also shows the 
 
 As soon as the bundle is completed, the download and share options (user needs privileges to see the share button) will appear. The user also receives an email with a link for download:
 
-![Download history](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_history_completed.png)
+![Download history](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_history_complited.png)
