@@ -1,4 +1,4 @@
-### Vocabulary Download Functionality 
+# Vocabulary Download Functionality 
 
 **Introduction:**
 
@@ -76,7 +76,7 @@ The result will include the following files:
 
 2. **CSV files:** These files contain only the differences between the two released versions of vocabularies.
 
-## CSV File Format:
+# CSV File Format:
 
 Each CSV file follows a specific format with columns representing different attributes in the CDM tables. The format may vary slightly depending on the specific table. Here is a general representation:
 
