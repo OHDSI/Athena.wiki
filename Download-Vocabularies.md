@@ -23,7 +23,7 @@ Fields:
 
 Note that the delta version should be older; otherwise, a validation message will be displayed.
 
-## Download Vocabulary
+## Download vocabularies
 
 The default download type is the vocabulary bundle.
 
@@ -57,7 +57,7 @@ If you select CPT4 vocabularies, an extra file will be present in the archive. T
 - Headers: Yes
 - Columns: The columns are the same as for the represented vocabularies tables
 
-## Download Delta of Vocabularies
+## Download delta of vocabularies
 
 To download the delta vocabulary bundle:
 
