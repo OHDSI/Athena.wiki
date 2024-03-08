@@ -9,7 +9,7 @@ To download a vocabulary, follow these steps:
 2. Click on the "Download Vocabularies" button.
 3. A dialog window will appear:
 
-![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_window.png)
+![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_vocabularies.png)
 
 Fields:
 
@@ -27,6 +27,7 @@ Note that the delta version should be older; otherwise, a validation message wil
 
 The default download type is the vocabulary bundle.
 
+![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_vocabulary_default.png)
 - Provide the name of the bundle.
 - Optionally, release the vocabulary version. If the version field is left empty, the latest version will be downloaded.
 
@@ -58,7 +59,7 @@ If you select CPT4 vocabularies, an extra file will be present in the archive. T
 - Columns: The columns are the same as for the represented vocabularies tables
 
 ## Download delta of vocabularies
-
+![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_vocabulary_delta.png)
 To download the delta vocabulary bundle:
 
 1. Check the "Delta from Older" checkbox.
@@ -84,3 +85,6 @@ Each CSV file follows a specific format with columns representing different attr
     - Columns holding the attributes relevant to the specific CDM table.
 
 Ensure that the delta version is older to avoid validation messages. Follow these guidelines for a smooth download experience.
+## Download history
+![Download history](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_history.png)
+![Download history](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_history_complited.png)
