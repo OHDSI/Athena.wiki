@@ -1,11 +1,8 @@
-**Revised Athena Application Documentation:**
-
+**Downloading Vocabulary:**
 The Athena application provides users with the capability to download vocabularies in two formats:
 
 1. Vocabularies in CSV format.
 2. Delta/difference between two chosen versions.
-
-**Downloading Vocabulary:**
 
 To download a vocabulary, follow these steps:
 
@@ -78,7 +75,7 @@ Ensure that the delta version is older to avoid validation messages. Follow thes
 
 The result will include the following files:
 
-- **delta.sql:** This SQL script updates the vocabulary version, ensuring correct SQL statement order and eliminating the need to disable constraints. Many commands include conditions in the WHERE clause, making the disabling of indexes unnecessary and potentially counterproductive.
+- delta.sql
 - DOMAIN.csv
 - VOCABULARY.csv
 - CONCEPT_RELATIONSHIP.csv
@@ -89,6 +86,8 @@ The result will include the following files:
 - CONCEPT.csv
 - CONCEPT_ANCESTOR.csv
 - README.md
+
+**delta.sql:** This SQL script updates the vocabulary version, ensuring correct SQL statement order and eliminating the need to disable constraints. Many commands include conditions in the WHERE clause, making the disabling of indexes unnecessary and potentially counterproductive.
 
 **CSV Files:**
 These files contain only the differences between the two released versions of vocabularies. Each CSV file follows a specific format with columns representing different attributes in the CDM tables:
