@@ -1,10 +1,11 @@
-### Download Vocabulary Functionality - Athena Application Documentation
+### Vocabulary Download Functionality 
 
 **Introduction:**
 
-The Athena application provides users with the ability to download vocabularies in two distinct formats: 
-1. The complete vocabulary in CSV format.
-2. The delta/difference between two chosen versions.
+The Athena application offers users the capability to download vocabularies in two distinct formats:
+
+1. Vocabularies in CSV format.
+2. Delta/difference between two chosen versions.
 
 **Downloading Vocabulary:**
 
@@ -12,37 +13,80 @@ To download a vocabulary, follow these steps:
 
 1. Navigate to the download page.
 2. Click on the "Download Vocabularies" button.
-3. A dialog window will appear with the following fields:
+3. A dialog window will appear:
 
-   a. **Name Bundle:** Enter the name of the prepared bundle containing all vocabularies.
-   
-   b. **Version:** Specify the version of the vocabulary to be downloaded.
-   
+![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_window.png)
+
+Fields:
+
+   a. **Bundle Name:** Enter the name of the bundle containing vocabularies. You will receive an email mentioning the Bundle name, and you can also view all available bundles in the user's history.
+
+   b. **Version:** Specify the release version of the vocabulary to be downloaded.
+
    c. **Delta from Older Version:** Check this box if you want to generate a delta of the vocabularies in the bundle.
-   
-   d. **Delta Version:** Specify the version of the vocabulary for comparison. Note that the delta version should be older; otherwise, a validation message will be displayed.
 
-**Complete Vocabulary Bundle:**
+   d. **Delta Version:** Specify the version of the vocabulary for comparison.
 
-The default download type is the complete vocabulary bundle. Provide the name of the bundle, and optionally, release the vocabulary version. If the version field is left empty, the latest version will be downloaded.
+Note that the delta version should be older; otherwise, a validation message will be displayed.
+
+**Vocabulary Bundle:**
+
+The default download type is the vocabulary bundle.
+
+- Provide the name of the bundle.
+- Optionally, release the vocabulary version. If the version field is left empty, the latest version will be downloaded.
 
 The result archive will contain the following files:
 
-- CSV file with tab delimiter, including headers and data.
+- VOCABULARY.csv
+- CONCEPT_ANCESTOR.csv
+- CONCEPT_SYNONYM.csv
+- CONCEPT_CLASS.csv
+- DOMAIN.csv
+- DRUG_STRENGTH.csv
+- CONCEPT.csv
+- CONCEPT_RELATIONSHIP.csv
+- RELATIONSHIP.csv
 
-For CPT4 vocabulary, additional files will be present in the archive.
+If you select CPT4 vocabularies, an extra file will be present in the archive. This is due to additional actions required to complete data for CPT4 Vocabulary, as detailed in the readme.txtx file.
+
+- CONCEPT_CPT4.csv
+- readme.txt
+- cpt.sh
+- cpt.bat
+- cpt4.jar
+
+**CSV File Format:**
+
+- File Format: CSV
+- Delimiter: TAB
+- Headers: Yes
+- Columns: The columns are the same as for the represented vocabularies tables
 
 **Delta Vocabulary Bundle:**
 
 To download the delta vocabulary bundle:
 
 1. Check the "Delta from Older" checkbox.
-2. Select the version for comparison.
+2. Select the version and delta version for comparison.
 
 The result will include the following files:
 
 1. **delta.sql file:** This SQL script updates the vocabulary version. It is designed to ensure that all SQL statements follow the correct order, eliminating the need to disable constraints. Many commands include conditions in the WHERE clause, making the disabling of indexes unnecessary and potentially counterproductive.
-   
+
 2. **CSV files:** These files contain only the differences between the two released versions of vocabularies.
+
+## CSV File Format:
+
+Each CSV file follows a specific format with columns representing different attributes in the CDM tables. The format may vary slightly depending on the specific table. Here is a general representation:
+
+1. **Column 1: row_change_type**
+    - Describes the type of change (I for Insert, U for Update, D for Delete).
+
+2. **Column 2: attribute_modified**
+    - Indicates the attribute that has been modified.
+
+3. **Column 3 to N: Table-specific attributes**
+    - Columns holding the attributes relevant to the specific CDM table.
 
 Ensure that the delta version is older to avoid validation messages. Follow these guidelines for a smooth download experience.
