@@ -1,13 +1,10 @@
 # Vocabulary Download Functionality 
 
-**Introduction:**
 
 The Athena application offers users the capability to download vocabularies in two distinct formats:
 
 1. Vocabularies in CSV format.
 2. Delta/difference between two chosen versions.
-
-**Downloading Vocabulary:**
 
 To download a vocabulary, follow these steps:
 
@@ -29,7 +26,7 @@ Fields:
 
 Note that the delta version should be older; otherwise, a validation message will be displayed.
 
-**Vocabulary Bundle:**
+## Download Vocabulary
 
 The default download type is the vocabulary bundle.
 
@@ -63,7 +60,7 @@ If you select CPT4 vocabularies, an extra file will be present in the archive. T
 - Headers: Yes
 - Columns: The columns are the same as for the represented vocabularies tables
 
-**Delta Vocabulary Bundle:**
+## Download Delta of Vocabularies
 
 To download the delta vocabulary bundle:
 
