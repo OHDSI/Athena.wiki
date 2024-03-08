@@ -67,13 +67,23 @@ To download the delta vocabulary bundle:
 
 The result will include the following files:
 
-1. **delta.sql file:** This SQL script updates the vocabulary version. It is designed to ensure that all SQL statements follow the correct order, eliminating the need to disable constraints. Many commands include conditions in the WHERE clause, making the disabling of indexes unnecessary and potentially counterproductive.
 
-2. **CSV files:** These files contain only the differences between the two released versions of vocabularies.
+delta.sql - This SQL script updates the vocabulary version. It is designed to ensure that all SQL statements follow the correct order, eliminating the need to disable constraints. Many commands include conditions in the WHERE clause, making the disabling of indexes 
 
-CSV File Format:
+DOMAIN.csv
+VOCABULARY.csv
+delta.sql
+CONCEPT_RELATIONSHIP.csv
+CONCEPT_SYNONYM.csv
+DRUG_STRENGTH.csv
+RELATIONSHIP.csv
+CONCEPT_CLASS.csv
+CONCEPT.csv
+CONCEPT_ANCESTOR.csv
+- These files contain only the differences between the two released versions of vocabularies. Each CSV file follows a specific format with columns representing different attributes in the CDM tables. The format may vary slightly 
 
-Each CSV file follows a specific format with columns representing different attributes in the CDM tables. The format may vary slightly depending on the specific table. Here is a general representation:
+README.md
+
 
 1. **Column 1: row_change_type**
     - Describes the type of change (I for Insert, U for Update, D for Delete).
