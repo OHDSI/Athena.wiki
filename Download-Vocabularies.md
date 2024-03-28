@@ -1,10 +1,10 @@
 **Downloading Vocabulary:**
-The Athena application provides users with the capability to download vocabularies in two formats:
+The Athena application provides users with the ability to download vocabularies in two formats:
 
-1. Vocabularies in CSV format.
+1. A full package (bundle).
 2. Delta/difference between two chosen versions.
 
-To download a vocabulary, follow these steps:
+To initiate a download, follow these steps:
 
 1. Navigate to the download page.
 2. Click on the "Download Vocabularies" button.
@@ -14,15 +14,15 @@ To download a vocabulary, follow these steps:
 
 Fields:
 
-   a. **Bundle Name:** Enter the name of the bundle. This name is useful to distinguish your downloads in the history. The bundle name will also be included in the email.
+   a. **Bundle Name:** Enter the name of the bundle. This name is useful to mark your downloads in the history. The bundle name will also be included in the email.
 
-   b. **Version:** Specify the release version of the vocabulary to be downloaded.
+   b. **Version:** Specify the Vocabularies release version to be downloaded.
 
-   c. **Delta from Older Version:** Check this box if you want to generate a delta of the vocabularies in the bundle.
+   c. **Delta from Older Version:** Check this box if you are interested in a delta.
 
-   d. **Delta Version:** Specify the release version of the vocabulary for comparison.
+   d. **Delta Version:** Specify the release version of the Vocabularies to generate the delta from.
 
-## Download Vocabularies
+## Download full bundles of the Vocabularies
 
 The default download type is the vocabulary bundle.
 
