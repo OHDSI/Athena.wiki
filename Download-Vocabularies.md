@@ -1,12 +1,12 @@
 **Downloading Vocabulary:**
-The Athena application provides users with the ability to download vocabularies in two formats:
+Athena allows you to download vocabularies in two formats:
 
-1. A full package (bundle).
-2. Delta/difference between two chosen versions.
+1. A full package (earlier called bundle).
+2. A Delta package containing the difference between two release versions.
 
 To initiate a download, follow these steps:
 
-1. Navigate to the download page.
+1. Navigate to the [download page](https://athena.ohdsi.org/vocabulary/list).
 2. Click on the "Download Vocabularies" button.
 3. A dialog window will appear:
 
@@ -14,23 +14,22 @@ To initiate a download, follow these steps:
 
 Fields:
 
-   a. **Bundle Name:** Enter the name of the bundle. This name is useful to mark your downloads in the history. The bundle name will also be included in the email.
+   a. **Package Name:** Enter the name of the package. This name is useful to mark your downloads in the history. The package name will also be included in the email.
 
-   b. **Version:** Specify the Vocabularies release version to be downloaded.
+   b. **Version:** Specify the release version to be downloaded.
 
-   c. **Delta from Older Version:** Check this box if you are interested in a delta.
+   c. **Delta from older version:** Check this box if you want to chose a delta package.
 
-   d. **Delta Version:** Specify the release version of the Vocabularies to generate the delta from.
+   d. **Delta version:** Specify the release version of the legacy version. Most likely, that is the version you are currently running. If you don't know what version that is please look it up in the VOCABULARY table with vocabulary_id='None'. Alternatively, look into CONCEPT_SYNONYM where concept_id=44819096.
 
-## Download full bundles of the Vocabularies
+## Download a full package
 
-The default download type is the vocabulary bundle.
+This is the download type most people chose. It will create a de-novo set of vocabulary tables.
 
 ![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_vocabulary_default.png)
 
-- Provide the name of the bundle.
-- Optionally, release the vocabulary version. 
-   - Note: If the version field is left empty, the latest version will be downloaded.
+- Provide the name of the package.
+- Optionally, set the release of the vocabulary version, if you want a legacy version. If you leave it empty, the latest version will be downloaded.
 
 The result archive will contain the following files:
 
@@ -44,14 +43,6 @@ The result archive will contain the following files:
 - CONCEPT_RELATIONSHIP.csv
 - RELATIONSHIP.csv
 
-If you select CPT4 vocabularies, an extra file will be present in the archive due to additional actions required to complete data for CPT4 Vocabulary, as detailed in the readme.txtx file.
-
-- CONCEPT_CPT4.csv
-- readme.txt
-- cpt.sh
-- cpt.bat
-- cpt4.jar
-
 **CSV File Format:**
 
 - File Format: CSV
@@ -59,14 +50,22 @@ If you select CPT4 vocabularies, an extra file will be present in the archive du
 - Headers: Yes
 - Columns: The columns are the same as for the represented vocabularies tables
 
-## Download Delta of Vocabularies
+If you select the CPT4 vocabulary, an extra file will be present in the archive due to additional actions required as per the license. This is necessary to complete the vocabulary from your installation, as detailed in the readme.txt file.
+
+- CONCEPT_CPT4.csv
+- readme.txt
+- cpt.sh
+- cpt.bat
+- cpt4.jar
+
+## Download a Delta package
 
 ![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_vocabulary_delta.png)
 
-To download the delta vocabulary bundle:
+To download the delta vocabulary package:
 
-- Provide the name of the bundle.
-- Provide the release vocabulary version. 
+- Provide the name of the package.
+- Provide the legacy vocabulary version. 
 - Check the "Delta from Older" checkbox.
 - Select the version and delta version for comparison.
 
