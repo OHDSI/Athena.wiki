@@ -1,8 +1,9 @@
 **Downloading Vocabulary:**
 Athena allows you to download vocabularies in two formats:
 
-1. A full package (earlier called bundle).
-2. A Delta package containing the difference between two release versions.
+* 1. A full package (earlier called bundle).
+* 2. A Delta package containing the difference between two release versions.
+* 3. Your download history.
 
 To initiate the download in either format, follow these steps:
 
@@ -20,16 +21,9 @@ Fields:
 
    c. **Delta from older version:** If you want to chose a delta package check this box. Then, specify the release version of the legacy version. Most likely, that is the version you are currently running. If you don't know what version that is please look it up in the VOCABULARY table with vocabulary_id='None'.
 
-## Download a full package
+## Installing a full package
 
-This is the download type most people chose. It will create a de-novo set of vocabulary tables.
-
-![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_vocabulary_default.png)
-
-- Provide the name of the package.
-- Optionally, set the release of the vocabulary version, if you want a legacy version. If you leave it empty, the latest version will be downloaded.
-
-The result archive will contain the following files:
+This is the download type most people chose. It will create a de-novo set of vocabulary tables. The resulting package contains an archive will contain the following files:
 
 - VOCABULARY.csv
 - CONCEPT_ANCESTOR.csv
@@ -56,21 +50,9 @@ If you select the CPT4 vocabulary, an extra file will be present in the archive 
 - cpt.bat
 - cpt4.jar
 
-## Download a Delta package
+## Installing a Delta package
 
-![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_vocabulary_delta.png)
-
-To download the delta vocabulary package:
-
-- Provide the name of the package.
-- Provide the legacy vocabulary version. 
-- Check the "Delta from Older" checkbox.
-- Select the version and delta version for comparison.
-
-**Note:**
-Ensure that the delta version is older to avoid validation messages. Follow these guidelines for a smooth download experience.
-
-The result will include the following files:
+The resulting package will include the following files:
 
 - delta.sql
 - DOMAIN.csv
@@ -84,10 +66,10 @@ The result will include the following files:
 - CONCEPT_ANCESTOR.csv
 - README.md
 
-**delta.sql:** This SQL script updates the vocabulary version, ensuring correct SQL statement order and eliminating the need to disable constraints. Many commands include conditions in the WHERE clause, making the disabling of indexes unnecessary and potentially counterproductive.
+**delta.sql:** This SQL script updates the vocabulary tables, ensuring correct SQL statement order and clauses and eliminating the need to disable constraints or indexes.
 
 **CSV Files:**
-These files contain only the differences between the two released versions of vocabularies. Each CSV file follows a specific format with columns representing different attributes in the CDM tables:
+These files contain the differences between the two versions. Each CSV file follows a specific format with columns representing different attributes in the CDM tables:
 
 1. **Column 1: row_change_type**
     - Describes the type of change (I for Insert, U for Update, D for Delete).
@@ -100,10 +82,7 @@ These files contain only the differences between the two released versions of vo
 
 ## Download History
 
-Download history contains all bundles available for the user. It also shows the status of each bundle. For example, here, the bundles are not ready yet and have a status of PENDING:
+Download history contains all packages made available to you. It also shows the status of each package as well as buttons to re-build, share the link with another user or archive.
 
 ![Download history](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_history.png)
 
-As soon as the bundle is completed, the download and share options (user needs privileges to see the share button) will appear. The user also receives an email with a link for download:
-
-![Download history](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_history_complited.png)
