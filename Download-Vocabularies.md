@@ -18,9 +18,7 @@ Fields:
 
    b. **Version:** Specify the release version to be downloaded.
 
-   c. **Delta from older version:** Check this box if you want to chose a delta package.
-
-   d. **Delta version:** Specify the release version of the legacy version. Most likely, that is the version you are currently running. If you don't know what version that is please look it up in the VOCABULARY table with vocabulary_id='None'. Alternatively, look into CONCEPT_SYNONYM where concept_id=44819096.
+   c. **Delta from older version:** If you want to chose a delta package check this box. Then, specify the release version of the legacy version. Most likely, that is the version you are currently running. If you don't know what version that is please look it up in the VOCABULARY table with vocabulary_id='None'.
 
 ## Download a full package
 
