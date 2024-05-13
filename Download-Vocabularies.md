@@ -4,7 +4,7 @@ Athena allows you to download vocabularies in two formats:
 1. A full package (earlier called bundle).
 2. A Delta package containing the difference between two release versions.
 
-To initiate a download, follow these steps:
+To initiate the download in either format, follow these steps:
 
 1. Navigate to the [download page](https://athena.ohdsi.org/vocabulary/list).
 2. Click on the "Download Vocabularies" button.
