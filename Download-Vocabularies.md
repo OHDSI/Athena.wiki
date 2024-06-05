@@ -12,7 +12,7 @@ To initiate the download in either of the two formats, follow these steps:
 2. Click on the "Download Vocabularies" button.
 3. A dialog window will appear:
 
-![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download-vocabularies.png)
+![Download window](https://github.com/OHDSI/Athena/blob/develop/wiki/download_vocabularies.png)
 
 Fields:
 
@@ -85,5 +85,5 @@ These files contain the differences between the two versions. Each CSV file foll
 
 Download history contains all packages made available to you. It also shows the status of each package as well as buttons to re-build, share the link with another user or archive.
 
-![Download history](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_history.png)
+![Download history](https://github.com/OHDSI/Athena/blob/develop/wiki/download_history.png)
 
