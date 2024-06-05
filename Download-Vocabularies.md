@@ -12,7 +12,7 @@ To initiate the download in either of the two formats, follow these steps:
 2. Click on the "Download Vocabularies" button.
 3. A dialog window will appear:
 
-![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download_vocabularies.png)
+![Download window](https://github.com/OHDSI/Athena/blob/WIKI/wiki/download-vocabularies.png)
 
 Fields:
 
